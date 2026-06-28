@@ -1,3 +1,49 @@
+class BodyPart {
+  final String id;
+  final String name;
+  final String svgId;
+  final int sortOrder;
+
+  const BodyPart({
+    required this.id,
+    required this.name,
+    required this.svgId,
+    required this.sortOrder,
+  });
+}
+
+class Disease {
+  final String id;
+  final String bodyPartId;
+  final String name;
+  final String description;
+  final int sortOrder;
+  final bool isActive;
+
+  const Disease({
+    required this.id,
+    required this.bodyPartId,
+    required this.name,
+    required this.description,
+    required this.sortOrder,
+    this.isActive = true,
+  });
+}
+
+class CaseImage {
+  final String id;
+  final String url;
+  final String? caption;
+  final int sortOrder;
+
+  const CaseImage({
+    required this.id,
+    required this.url,
+    this.caption,
+    this.sortOrder = 0,
+  });
+}
+
 // Case model - matches cases table
 class InsuranceCase {
   final String id;
